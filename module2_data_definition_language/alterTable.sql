@@ -1,0 +1,3 @@
+ALTER TABLE persons
+--ADD email VARCHAR(50) NOT NULL
+DROP COLUMN phone_number
